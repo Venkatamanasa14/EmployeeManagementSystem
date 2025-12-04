@@ -1,0 +1,160 @@
+/* Header row: title + add button */
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.list-header h2 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* Generic button styles */
+.btn {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.4);
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.btn-secondary:hover {
+  background: #e5e7eb;
+}
+
+.btn-success {
+  background: #16a34a;
+  color: white;
+}
+
+.btn-success:hover {
+  background: #15803d;
+}
+
+.btn-danger {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+}
+
+/* Filters row */
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filters input,
+.filters select {
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 10px;
+  border: 1.5px solid #d1d5db;
+  font-size: 14px;
+  color: #111827;
+  background: #f9fafb;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.filters input:focus,
+.filters select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+  background: #ffffff;
+}
+
+/* Table styling */
+.emp-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.emp-table th,
+.emp-table td {
+  padding: 12px 14px;
+  font-size: 14px;
+}
+
+.emp-table thead {
+  background: linear-gradient(90deg, #2563eb, #7c3aed);
+}
+
+.emp-table th {
+  color: #ffffff;
+  text-align: left;
+  font-weight: 600;
+}
+
+.emp-table tbody tr:nth-child(odd) {
+  background: #f9fafb;
+}
+
+.emp-table tbody tr:nth-child(even) {
+  background: #ffffff;
+}
+
+.emp-table tbody tr:hover {
+  background: #e0ecff;
+}
+
+.emp-table td {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.actions {
+  white-space: nowrap;
+}
+
+.actions .btn {
+  margin-right: 6px;
+}
+
+/* Empty state */
+.empty-message {
+  text-align: center;
+  padding: 20px 10px;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pagination span {
+  font-size: 14px;
+  color: #4b5563;
+}
